@@ -312,10 +312,10 @@ export const EXPERIENCIA = [
     ],
   },
   {
-    fecha: '2022 – Actualidad',
+    fecha: '2022 – 2026',
     puesto: 'Ingeniería de Sistemas Computacionales',
-    lugar: 'Universidad Privada del Norte (UPN) · 10.º ciclo',
-    puntos: ['Culmino mis estudios en 2026.'],
+    lugar: 'Universidad Privada del Norte (UPN) · Egresado',
+    puntos: ['Culminé el plan de estudios el 06/12/2026.'],
   },
 ]
 
@@ -329,6 +329,7 @@ export const STACK: { titulo: string; items: string[] }[] = [
 ]
 
 export const CERTIFICACIONES = [
+  { nombre: 'CCNA: Redes Empresariales, Seguridad y Automatización', emisor: 'Cisco Networking Academy', fecha: 'Nov. 2026' },
   { nombre: 'Linux Essentials', emisor: 'Cisco Networking Academy', fecha: 'Jul. 2025' },
   { nombre: 'CCNA: Introducción a las Redes', emisor: 'Cisco Networking Academy', fecha: 'Jun. 2025' },
   { nombre: 'AWS Academy Cloud Foundations', emisor: 'AWS Academy · 20 horas', fecha: 'Mar. 2025' },

@@ -231,7 +231,7 @@ export default function Home() {
             <h2 className="reveal">Perfil profesional</h2>
             <div className="perfil-texto reveal">
               <p className="declaracion">
-                Estudiante de 10.º ciclo de Ingeniería de Sistemas Computacionales en la UPN. Me gusta entender bien lo
+                Egresado de Ingeniería de Sistemas Computacionales de la UPN. Me gusta entender bien lo
                 que necesita un negocio antes de escribir una línea de código.
               </p>
               <p>
