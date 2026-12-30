@@ -312,10 +312,10 @@ export const EXPERIENCIA = [
     ],
   },
   {
-    fecha: '2022 – 2026',
+    fecha: '2022 – 2027',
     puesto: 'Ingeniería de Sistemas Computacionales',
-    lugar: 'Universidad Privada del Norte (UPN) · Egresado',
-    puntos: ['Culminé el plan de estudios el 06/12/2026.'],
+    lugar: 'Universidad Privada del Norte (UPN)',
+    puntos: ['Próximo egreso: finales de febrero de 2027.'],
   },
 ]
 
